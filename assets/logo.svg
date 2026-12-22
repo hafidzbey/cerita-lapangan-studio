@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="200" viewBox="0 0 720 200" role="img" aria-label="CeritaLapangan Studio logo">
+  <rect width="720" height="200" rx="28" fill="#991B1B"/>
+  <g transform="translate(18 20)"><circle cx="80" cy="80" r="52" fill="none" stroke="#FFFFFF" stroke-width="9"/><path d="M68 56 L110 80 L68 104 Z" fill="#FACC15"/><path d="M28 132 h104" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/></g>
+  <text x="196" y="96" font-family="Inter, 'Plus Jakarta Sans', Arial, sans-serif" font-size="32" font-weight="800" fill="#FFFFFF">CeritaLapangan Studio</text>
+  <text x="198" y="136" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="500" fill="#FACC15">Riset cerita olahraga, jadi naskah dokumenter.</text>
+</svg>
